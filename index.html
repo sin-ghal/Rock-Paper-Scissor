@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rock Paper Scissors</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url("rockpaper.avif");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 600px;
+      border: 2px solid #333;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.9);
+      box-sizing: border-box;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .choice {
+      width: 120px;
+      padding: 12px;
+      border: 2px solid #333;
+      border-radius: 8px;
+      background: #fafafa;
+      cursor: pointer;
+      text-align: center;
+      font-weight: bold;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    .choice:hover {
+      background: #e6e6e6;
+      transform: scale(1.05);
+    }
+
+    /* TRANSPARENT MIDDLE BOX */
+    .center {
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.3);
+      padding: 10px 16px;
+      border-radius: 8px;
+      backdrop-filter: blur(6px);
+    }
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .box {
+      width: 150px;
+      padding: 12px;
+      border: 2px solid #333;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+      background: #fdfdfd;
+    }
+
+    .vs-small {
+      font-weight: bold;
+      font-size: 16px;
+      color: #666;
+    }
+
+    #resetBtn {
+      margin-top: 12px;
+      padding: 8px 20px;
+      border: none;
+      border-radius: 6px;
+      background: #333;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    #resetBtn:hover {
+      background: #555;
+      transform: scale(1.05);
+    }
+
+    /* Responsive layout */
+    @media (max-width: 600px) {
+      .container {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Left side -->
+    <div class="left">
+      <div class="choice rock">Rock</div>
+      <div class="choice paper">Paper</div>
+      <div class="choice scissor">Scissors</div>
+    </div>
+
+    <!-- Center -->
+    <div class="center">Result</div>
+
+    <!-- Right side -->
+    <div class="right">
+      <div class="box your">Your Input</div>
+      <div class="vs-small">VS</div>
+      <div class="box comp">Computer Input</div>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
